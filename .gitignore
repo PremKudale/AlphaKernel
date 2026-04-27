@@ -1,0 +1,42 @@
+# obj/
+obj/
+*.o
+
+# bin/
+bin/
+*.exe
+
+# Binaries
+trading_engine
+
+# Root-level CSV (generated data)
+*.csv
+
+# Old main (replaced by src/main.c)
+main.c
+
+# Misc
+Done!
+
+
+# Data files (generated at runtime)
+data/*.csv
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug
+*.dSYM/
+*.pdb
+
+# Logs
+*.log
